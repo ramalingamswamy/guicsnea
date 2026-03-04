@@ -1,0 +1,85 @@
+from tkinter import *# using tkinter to present user interface
+root = Tk()#Tk() respresentign the top of the Gui
+root.title("A Vij CS NEA GAME SCREEN")# name of the window that will be opened
+root.geometry("600x600")# size of the window that will be opened
+LevelSelec1 = Label(root, text = "Level Selection Tool", height = 2, width = 14)# label used in order to display the form of a level selection tool
+LevelSelec1.place(x =310, y =310)#placement of the label, level selection tool
+button2 = Button(root, text = "Level 1", height = 2, width = 5)#Level 1 Button including height and width
+button2.place(x =260, y = 360)#Location of Level 1 Button Placement
+button3 = Button(root, text = "Level 2", height = 2, width = 5)#level 2 button including height and the width of the button
+button3.place(x =340, y = 360)#location of the level 2 button placement
+button4 = Button(root, text = "Level 3", height = 2, width = 5)#level 3 button placement including the height and width of the button
+button4.place(x =420, y = 360)# location of the level 3 button placement
+button5 = Button(root, text = "Level 4", height = 2, width = 5)# Level 4 Button including the height and the width 
+button5.place(x =260, y = 410) # location of the level 4 button and its placement
+button6 = Button(root, text = "Level 5", height = 2, width = 5)#level 5 button placement including the height and width of the button
+button6.place(x =340, y = 410)# position location of level 5 button
+button7 = Button(root, text = "Level 6", height = 2, width = 5)#level6 button placement including the height and width of the button
+button7.place(x =420, y = 410)#location of level 6 button
+button8 = Button(root, text = "Level 7", height = 2, width = 5)#level 7 button placement including the height and width of the button
+button8.place(x =260, y = 460)# position of the level 7 button
+button9 = Button(root, text = "Level 8", height = 2, width = 5)#level 8 button placement including the height and width of the button
+button9.place(x =340, y = 460)# location of level 8 button
+button10 = Button(root, text = "Level 9", height = 2, width = 5)# Level 9 button placement including the height and width of the button
+button10.place(x =420, y = 460)# location of level 9 button 
+'''
+character selection tool
+'''
+charsecPng = Button(root, text="", height = 8, width = 20)#Character Selection Tool, image containing all the different characters for users to chose from.
+charsecPng.place(x = 200, y=20)#placement of the image containing different characters
+CharsecA = Label(root, text="Character Selection Tool", height = 2, width = 16)#labelled form of character selection tool
+CharsecA.place(x=235, y=160)#location of label
+buttonA1 = Button(root, text="Character 1", height = 2, width = 6)#height and width of the character1 including location in line below
+buttonA1.place(x=175, y=210)
+buttonA2 = Button(root, text="Character 2", height = 2, width = 6)# height and width of character 2 including the location in line below
+buttonA2.place(x=270, y=210)
+buttonA3 = Button(root, text="Character 3", height = 2, width = 6)#height and width of the character 3 including the location in line below
+buttonA3.place(x=365, y=210)# all located on the same y pixel line of 210
+'''
+monochromatic colour selection tool
+'''
+MonColourSelec = Label(root, text="Colour Selection", height = 2, width = 14)# Monochromatic Colour Selection Label used here
+MonColourSelec.place(x=10, y=310)#position of the colour selection label
+def select1():
+    bgcolour = "Red"
+def select2():
+    bgcolour = "Yellow"
+def select3():
+    bgcolour = "White"
+def select4():
+    bgcolour = "Black"
+buttonM1 = Button(root, text ="Colour: Red", height = 2, width = 6, fg="red", command= select1)#Monochromatic Colour selection for red colour including height, width and location listed below, including the font colours
+buttonM1.place(x= 10, y=350)
+buttonM2 = Button(root, text ="Colour: Yellow", height = 2, width = 7,fg ="yellow", command= select2)#Monochromatic Colour selection for yellow colour including height, width and location listed below,including font colour
+buttonM2.place(x= 100, y=350)
+buttonM3 = Button(root, text ="Colour: White", height = 2, width = 6, fg="white", command= select3)#Monochromatic Colour selection for white colour including height, width and location listed below, including font colour
+buttonM3.place(x= 10, y=400)
+buttonM3 = Button(root, text ="Colour: Black", height = 2, width = 7, fg="black", command= select4)#Monochromatic Colour selection for black colour including height, width and location listed below, including font colour
+buttonM3.place(x= 100, y=400)
+
+'''
+Exit or quit button
+'''
+def destruct():
+    root.quit()
+exitbutton = Button(root, text="Exit/Quit Game", command = destruct, height =2, width=10)
+exitbutton.place(x = 50, y=500)
+
+root.mainloop()#Allows to continue running the selction tools in the GUI
+'''
+Monochromatic Colour Selection Tool
+
+button1 = Button(root, text = "Level Selection Tool", height = 2, width = 12)
+button1.place(x =50, y =100)
+
+
+from tkinter import *
+
+window = Tk()
+window.geometry("200x200")
+window.title("CS NEA A VIJ GUI")
+
+window.config(background="White")
+
+window.mainloop()
+'''
